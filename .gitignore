@@ -1,0 +1,9 @@
+# Jekyll generated output and caches
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Local Ruby dependencies, if installed with Bundler
+.bundle/
+vendor/bundle/

@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="wrapper">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="page-link{% if page.url == '/' %} active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+      <details class="nav-group"{% if page.url contains '/physically-based-sky' or page.url contains '/multithreading' %} open{% endif %}>
+        <summary class="page-link{% if page.url contains '/physically-based-sky' or page.url contains '/multithreading' %} active{% endif %}">Features</summary>
+        <div class="submenu">
+          <a class="page-link{% if page.url contains '/physically-based-sky' %} active{% endif %}" href="{{ '/physically-based-sky/' | relative_url }}">Physically-Based Sky</a>
+          <a class="page-link{% if page.url contains '/multithreading' %} active{% endif %}" href="{{ '/multithreading/' | relative_url }}">Multithreading</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>

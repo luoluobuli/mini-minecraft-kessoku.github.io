@@ -1,0 +1,8 @@
+title: Kessoku Mini Minecraft
+description: Documentation for Kessoku Mini Minecraft
+theme: minima
+github:
+  is_project_page: false
+
+plugins:
+  - jekyll-feed

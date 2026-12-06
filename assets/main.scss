@@ -1,0 +1,126 @@
+---
+---
+@import "minima";
+
+:root {
+  --page-bg: #f3f6f8;
+  --surface: #ffffff;
+  --text: #24313b;
+  --accent: #287a72;
+  --font-body: Verdana, sans-serif;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+.site-header {
+  background: var(--surface);
+  border-top: 5px solid var(--accent);
+  font-family: "Segoe UI", Verdana, serif;
+}
+
+.site-header .site-title {
+  font-size: 2rem;
+}
+
+.site-header .site-nav {
+  font-family: "Segoe UI", Verdana, serif;
+}
+
+.site-header .wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.site-title, .site-title:visited, .site-nav .page-link {
+  color: var(--text);
+}
+
+.site-title:hover, .site-nav .page-link:hover, a {
+  color: var(--accent);
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+  font-size: 1rem;
+}
+
+.nav-group {
+  position: relative;
+  margin: 0;
+  cursor: pointer;
+}
+
+.nav-group summary {
+  list-style: none;
+}
+
+.nav-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-group summary::after {
+  content: " ▾";
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  z-index: 10;
+  top: 100%;
+  right: 0;
+  min-width: 13rem;
+  padding: .4rem 0;
+  background: var(--surface);
+  box-shadow: 0 4px 12px #0002;
+}
+
+.nav-group[open] .submenu {
+  display: block;
+}
+
+.submenu .page-link {
+  display: block;
+  padding: .4rem .8rem;
+}
+
+.page-link.active {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.page-content {
+  background: var(--surface);
+  border-radius: 10px;
+  margin-top: 1.5rem;
+  padding: 2rem;
+}
+
+.site-footer {
+  display: none;
+}
+
+@media screen and (max-width: 600px) {
+  .site-header .wrapper {
+    display: block;
+  }
+
+  .site-nav {
+    position: static;
+    display: flex;
+    float: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    
+  }
+}
