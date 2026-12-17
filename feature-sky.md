@@ -5,7 +5,6 @@ permalink: /physically-based-sky/
 ---
 
 # Physically-Based Sky Atmosphere
-
 ### References
 
 - [A Scalable and Production Ready Sky and Atmosphere Rendering Technique](https://sebh.github.io/publications/egsr2020.pdf)

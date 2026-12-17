@@ -16,6 +16,11 @@ body {
   font-family: var(--font-body);
 }
 
+// Let the documentation use wide desktop screens while keeping consistent gutters.
+.wrapper {
+  max-width: 1600px;
+}
+
 .site-header {
   background: var(--surface);
   border-top: 5px solid var(--accent);
@@ -50,6 +55,8 @@ body {
   display: flex;
   gap: 1.25rem;
   align-items: center;
+  justify-content: flex-end;
+  margin-left: auto;
   font-size: 1rem;
 }
 
@@ -101,7 +108,36 @@ body {
   background: var(--surface);
   border-radius: 10px;
   margin-top: 1.5rem;
-  padding: 2rem;
+  padding: clamp(1.25rem, 3vw, 3rem);
+  overflow-wrap: anywhere;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.feature-grid > * {
+  min-width: 0;
+}
+
+.feature-grid__text > :first-child {
+  margin-top: 0;
+}
+
+.feature-grid__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media screen and (max-width: 900px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .site-footer {
