@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" role="img" aria-labelledby="title desc"><title id="title">Player physics: each substep</title><desc id="desc">Input and velocity update, flight check, free movement or per-axis DDA collision, then player and eye-camera movement.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#333"/></marker></defs>
+<rect width="620" height="440" fill="white"/>
+<rect x="20" y="45" width="580" height="380" fill="#f5f5f5"/>
+<text x="310" y="25.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#333">Player physics: each substep</text>
+<rect x="205" y="60" width="210" height="48" rx="8" fill="#fff" stroke="#333"/>
+<text x="310.0" y="84.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Read input / update velocity</text>
+<path d="M310 108 V132" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M310 133 L395 172 L310 211 L225 172 Z" fill="#fff" stroke="#333"/>
+<text x="310" y="172.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Flight mode?</text>
+<path d="M225 172 H135 V236" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="177" y="157.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Yes</text>
+<path d="M395 172 H485 V236" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="445" y="157.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">No</text>
+<rect x="45" y="237" width="180" height="64" rx="8" fill="#fff" stroke="#333"/>
+<text x="135.0" y="260.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Free movement</text>
+<text x="135.0" y="278.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">through terrain</text>
+<rect x="385" y="237" width="200" height="64" rx="8" fill="#fff" stroke="#333"/>
+<text x="485.0" y="260.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">DDA checks on X / Y / Z</text>
+<text x="485.0" y="278.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Clip blocked motion</text>
+<path d="M135 301 V335 H310 V359" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M485 301 V335 H310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="205" y="360" width="210" height="48" rx="8" fill="#fff" stroke="#333"/>
+<text x="310.0" y="384.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Move player + eye camera</text>
+</svg>

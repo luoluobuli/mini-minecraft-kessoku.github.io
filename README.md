@@ -51,3 +51,37 @@ Documentation site for the Kessoku Mini Minecraft game engine.
    ```html
    <a class="page-link{% if page.url contains '/water-simulation' %} active{% endif %}" href="{{ '/water-simulation/' | relative_url }}">Water Simulation</a>
    ```
+
+## Preview on macOS (before pushing)
+
+Use a current Ruby installation rather than macOS's system Ruby 2.6. If needed, install Ruby with Homebrew:
+
+```sh
+brew install ruby
+export PATH="$(brew --prefix ruby)/bin:$PATH"
+```
+
+From the `website` directory, install dependencies locally and start the preview:
+
+```sh
+gem install bundler
+bundle config set --local path vendor/bundle
+bundle install
+bundle exec jekyll serve --livereload --host 127.0.0.1
+```
+
+Open http://127.0.0.1:4000. Use **Features** in the header to switch pages. Saving Markdown or styles rebuilds the site and refreshes the browser. Restart the server after changing `_config.yml`. Press Ctrl+C to stop. This only serves a local preview; it does not publish or push anything.
+
+To check the generated site without starting a server:
+
+```sh
+bundle exec jekyll build
+```
+
+## Feature images
+
+The inventory, crafting, and third-person pages already use screenshots copied into `images/`.
+
+The cave page uses `images/caves.png`, cropped from the supplied gameplay screenshot. To replace it, save a new image at the same path.
+
+Prefer a 16:9 PNG or JPG around 1280 pixels wide. The layout scales images without cropping. Keep screenshots focused on the feature and avoid large inventory overlays in the cave image. No extra image is needed for the sound page; a short gameplay clip with audio can be linked later.

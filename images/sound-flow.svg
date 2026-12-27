@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" role="img" aria-labelledby="title desc"><title id="title">Sound: player action and focus state</title><desc id="desc">Unfocused windows pause audio. Focused gameplay selects action cues; movement loops fade out when movement stops.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#333"/></marker></defs>
+<rect width="620" height="440" fill="white"/>
+<rect x="20" y="45" width="580" height="380" fill="#f5f5f5"/>
+<text x="310" y="25.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#333">Sound: player action and focus state</text>
+<rect x="185" y="60" width="250" height="48" rx="8" fill="#fff" stroke="#333"/>
+<text x="310.0" y="84.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Player action / state update</text>
+<path d="M310 108 V127" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M310 128 L395 167 L310 206 L225 167 Z" fill="#fff" stroke="#333"/>
+<text x="310" y="167.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Window focused?</text>
+<path d="M395 167 H490 V226" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="446" y="150.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">No</text>
+<rect x="400" y="227" width="180" height="48" rx="8" fill="#fff" stroke="#333"/>
+<text x="490.0" y="251.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Pause audio</text>
+<path d="M310 206 V230" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="334" y="219.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Yes</text>
+<rect x="175" y="231" width="210" height="54" rx="8" fill="#fff" stroke="#333"/>
+<text x="280.0" y="249.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Select material / state cue</text>
+<text x="280.0" y="267.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Play preloaded sound</text>
+<path d="M280 285 V312 H145 V325" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M340 285 V312 H475 V325" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="35" y="326" width="220" height="70" rx="8" fill="#fff" stroke="#333"/>
+<text x="145.0" y="352.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Movement stops</text>
+<text x="145.0" y="370.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Fade footsteps / swim loops</text>
+<rect x="365" y="326" width="220" height="70" rx="8" fill="#fff" stroke="#333"/>
+<text x="475.0" y="352.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Eye immersion changes</text>
+<text x="475.0" y="370.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Update underwater ambience</text>
+</svg>

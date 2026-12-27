@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" role="img" aria-labelledby="title desc"><title id="title">Crafting: validate before changing items</title><desc id="desc">Match recipe and check capacity. Failed checks leave items unchanged; success adds output and consumes ingredients.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#333"/></marker></defs>
+<rect width="620" height="440" fill="white"/>
+<rect x="20" y="45" width="580" height="380" fill="#f5f5f5"/>
+<text x="310" y="25.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="bold" fill="#333">Crafting: validate before changing items</text>
+<rect x="75" y="60" width="210" height="48" rx="8" fill="#fff" stroke="#333"/>
+<text x="180.0" y="84.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Arrange ingredients</text>
+<path d="M180 108 V127" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M180 128 L265 167 L180 206 L95 167 Z" fill="#fff" stroke="#333"/>
+<text x="180" y="167.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Recipe found?</text>
+<path d="M180 206 V228" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="204" y="216.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Yes</text>
+<path d="M180 229 L265 268 L180 307 L95 268 Z" fill="#fff" stroke="#333"/>
+<text x="180" y="268.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Output fits?</text>
+<path d="M265 167 H450 V240" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="325" y="150.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">No</text>
+<path d="M265 268 H344" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="303" y="251.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">No</text>
+<rect x="345" y="241" width="230" height="54" rx="8" fill="#fff" stroke="#333"/>
+<text x="460.0" y="268.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Keep all items unchanged</text>
+<path d="M180 307 V346" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="204" y="326.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Yes</text>
+<rect x="65" y="347" width="230" height="62" rx="8" fill="#fff" stroke="#333"/>
+<text x="180.0" y="369.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Add output to inventory</text>
+<text x="180.0" y="387.0" text-anchor="middle" dominant-baseline="middle" font-family="Verdana,sans-serif" font-size="14" font-weight="normal" fill="#333">Consume ingredients</text>
+</svg>
