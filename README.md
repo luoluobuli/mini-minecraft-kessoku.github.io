@@ -2,8 +2,8 @@
 
 Documentation site for the Kessoku Mini Minecraft game engine.
 
-## Implementation Instructions (Windows)
-### Preview the site locally
+## Preview the site locally
+### Windows
 #### Prerequisites
 
 1. Install Ruby from [RubyInstaller](https://rubyinstaller.org/downloads/). Select the option to add Ruby to `PATH`.
@@ -31,29 +31,7 @@ Documentation site for the Kessoku Mini Minecraft game engine.
 
    Pages with Mermaid charts load the Mermaid renderer from jsDelivr, so the browser needs internet access for those charts to appear. If the page loads but the chart does not, refresh after confirming the browser can reach `cdn.jsdelivr.net`.
 
-### Add a new feature page
-
-1. From the repository root, create a Markdown file named for the feature, for example `feature-water.md`.
-2. Add Jekyll front matter at the top of the file. Set a page title and a URL permalink with a leading and trailing slash:
-
-   ```yaml
-   ---
-   layout: default
-   title: Water Simulation
-   permalink: /water-simulation/
-   ---
-   ```
-
-3. Add the page content below the closing `---` using Markdown.
-
-4. Add a navigation link in `_includes/header.html` so visitors can find the page. Add it inside the `<div class="submenu">` within the `Features` navigation group. Use the permalink as the link destination and the page title as its label. For example:
-
-   ```html
-   <a class="page-link{% if page.url contains '/water-simulation' %} active{% endif %}" href="{{ '/water-simulation/' | relative_url }}">Water Simulation</a>
-   ```
-
-## Preview on macOS (before pushing)
-
+### MacOS
 Use a current Ruby installation rather than macOS's system Ruby 2.6. If needed, install Ruby with Homebrew:
 
 ```sh
@@ -77,6 +55,27 @@ To check the generated site without starting a server:
 ```sh
 bundle exec jekyll build
 ```
+
+## Add a new feature page
+
+1. From the repository root, create a Markdown file named for the feature, for example `feature-water.md`.
+2. Add Jekyll front matter at the top of the file. Set a page title and a URL permalink with a leading and trailing slash:
+
+   ```yaml
+   ---
+   layout: default
+   title: Water Simulation
+   permalink: /water-simulation/
+   ---
+   ```
+
+3. Add the page content below the closing `---` using Markdown.
+
+4. Add a navigation link in `_includes/header.html` so visitors can find the page. Add it inside the `<div class="submenu">` within the `Features` navigation group. Use the permalink as the link destination and the page title as its label. For example:
+
+   ```html
+   <a class="page-link{% if page.url contains '/water-simulation' %} active{% endif %}" href="{{ '/water-simulation/' | relative_url }}">Water Simulation</a>
+   ```
 
 ## Feature images
 
